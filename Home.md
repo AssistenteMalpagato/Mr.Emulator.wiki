@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/banner.svg" alt="Mr. Emulator — your personal arcade cabinet" width="100%">
+<img src="https://github.com/VjAlbert/Mr.Emulator/blob/main/build/icon.png" alt="Mr. Emulator — your personal arcade cabinet" width="100%">
 
 **English** · [Italiano](it/Home.md)
 
