@@ -2,7 +2,7 @@
 
 <img src="https://github.com/VjAlbert/Mr.Emulator/blob/main/build/icon.png" alt="Mr. Emulator — your personal arcade cabinet" width="100%">
 
-**English** · [Italiano](it/Home.md)
+**English** · [Italiano](https://github.com/VjAlbert/Mr.Emulator/wiki/Mr.-Emulator-Wiki-%E2%80%90-ITA)
 
 </div>
 
