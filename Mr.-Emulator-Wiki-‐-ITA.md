@@ -2,7 +2,7 @@
 
 <img src="../img/banner-it.svg" alt="Mr. Emulator — il tuo cabinato arcade personale" width="100%">
 
-[English](../Home.md) · **Italiano**
+[English](https://github.com/VjAlbert/Mr.Emulator/wiki) · **Italiano**
 
 </div>
 
