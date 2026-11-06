@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://github.com/VjAlbert/Mr.Emulator/blob/main/build/icon.png" alt="Mr. Emulator — your personal arcade cabinet" width="100%">
+
 [English](https://github.com/VjAlbert/Mr.Emulator/wiki) · **Italiano**
 
 </div>
